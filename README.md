@@ -39,7 +39,7 @@
  -->
 <br/>
 
-<a href="https://github.com/yash-o1">
+<a href="https://github.com/ysxs-.o">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=yash-o1&theme=buefy&show_icons=true" />
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yash-o1&theme=buefy&layout=compact" />
 </a>
